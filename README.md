@@ -306,39 +306,3 @@ curl -X POST http://localhost:8080/api/auth/login \
 2. Ingresar credenciales: jorge / 1234
 3. Verificar redirección a `empleados.html`
 4. Probar las operaciones CRUD
-
-## Solución de Problemas
-
-### Error de conexión a la base de datos
-- Verificar que PostgreSQL esté ejecutándose
-- Verificar que el puerto sea el correcto (5433)
-- Verificar credenciales en `application.properties`
-
-### CORS errors en el navegador
-- Verificar que el backend esté ejecutándose
-- Verificar que la configuración CORS esté activa
-
-### La aplicación no inicia
-- Verificar que Java 17 esté instalado
-- Verificar que el puerto 8080 no esté en uso
-- Revisar los logs de inicio
-
-## Video de Demostración
-
-[Incluir enlace al video de máximo 5 minutos mostrando:]
-1. Login con credenciales válidas e inválidas
-2. Listar todos los empleados
-3. Crear un nuevo empleado
-4. Editar un empleado existente
-5. Buscar empleados
-6. Eliminar un empleado
-7. Cerrar sesión
-
-## Autor
-
-[Tu Nombre]
-[Tu Correo]
-
-## Licencia
-
-Este proyecto es parte del Laboratorio 05 del curso de Desarrollo de Software.
