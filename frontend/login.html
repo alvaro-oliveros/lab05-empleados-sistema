@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema de Empleados</title>
+    <link rel="stylesheet" href="login-styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Sistema de Gestión de Empleados</h1>
+                <p>Ingrese sus credenciales para continuar</p>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="login">Usuario</label>
+                    <input
+                        type="text"
+                        id="login"
+                        name="login"
+                        required
+                        placeholder="Ingrese su usuario"
+                        autocomplete="username"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="clave">Contraseña</label>
+                    <input
+                        type="password"
+                        id="clave"
+                        name="clave"
+                        required
+                        placeholder="Ingrese su contraseña"
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+                <button type="submit" id="loginButton" class="login-button">
+                    <span id="buttonText">Iniciar Sesión</span>
+                    <span id="buttonLoader" class="loader" style="display: none;"></span>
+                </button>
+            </form>
+
+            <div class="login-footer">
+                <p>Usuarios de prueba:</p>
+                <ul>
+                    <li><strong>jorge</strong> / 1234</li>
+                    <li><strong>max</strong> / 1234</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+meta {
+  name: Create Empleado
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/empleados
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nombre": "Juan",
+    "apellido": "Pérez",
+    "email": "juan.perez@test.com",
+    "telefono": "999888777",
+    "fechaContratacion": "2024-01-15",
+    "salario": 3500.00,
+    "cargo": "Desarrollador",
+    "departamentoId": 2
+  }
+}

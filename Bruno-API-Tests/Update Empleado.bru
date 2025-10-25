@@ -1,0 +1,24 @@
+meta {
+  name: Update Empleado
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:8080/api/empleados/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nombre": "Ana",
+    "apellido": "Pérez",
+    "email": "ana.perez@empresa.com",
+    "telefono": "999111222",
+    "fechaContratacion": "2021-03-10",
+    "salario": 4000.00,
+    "cargo": "Analista RRHH Senior",
+    "departamentoId": 1
+  }
+}
