@@ -20,6 +20,7 @@ public class EmpleadoService {
 
     public List<EmpleadoDTO> obtenerTodos() {
         return empleadoRepository.findAll().stream()
+                .sorted((e1, e2) -> e1.getId().compareTo(e2.getId()))
                 .map(this::convertirADTO)
                 .collect(Collectors.toList());
     }
@@ -70,6 +71,7 @@ public class EmpleadoService {
     public List<EmpleadoDTO> buscarPorNombre(String termino) {
         return empleadoRepository.findByNombreContainingIgnoreCaseOrApellidoContainingIgnoreCase(termino, termino)
                 .stream()
+                .sorted((e1, e2) -> e1.getId().compareTo(e2.getId()))
                 .map(this::convertirADTO)
                 .collect(Collectors.toList());
     }
@@ -77,6 +79,7 @@ public class EmpleadoService {
     public List<EmpleadoDTO> buscarPorDepartamento(Long departamentoId) {
         return empleadoRepository.findByDepartamentoId(departamentoId)
                 .stream()
+                .sorted((e1, e2) -> e1.getId().compareTo(e2.getId()))
                 .map(this::convertirADTO)
                 .collect(Collectors.toList());
     }
