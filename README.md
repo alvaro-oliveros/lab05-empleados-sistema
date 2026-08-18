@@ -1,17 +1,21 @@
-# Laboratorio 05 - Sistema de Gestión de Empleados
+# Gestión de Empleados — Spring Boot + PostgreSQL
+
+![Java](https://img.shields.io/badge/Java-17-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-brightgreen) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-336791) ![Axios](https://img.shields.io/badge/Axios-HTTP%20Client-5A29E4) ![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
 
 Sistema web completo con autenticación de usuarios y operaciones CRUD sobre empleados, desarrollado con arquitectura en capas usando Spring Boot, PostgreSQL y Axios.
 
-## Características
+> 🧱 Proyecto base de aprendizaje — el punto de partida antes de construir proyectos más completos como [restaurante-hub](https://github.com/alvaro-oliveros/restaurante-hub).
 
-- **Autenticación de Usuarios**: Sistema de login con validación de credenciales
-- **CRUD Completo de Empleados**: Crear, Leer, Actualizar y Eliminar empleados
-- **Gestión de Departamentos**: Asignación de empleados a departamentos
-- **Búsqueda**: Búsqueda de empleados por nombre o apellido
-- **Validaciones**: Validación de datos tanto en backend como frontend
-- **Interfaz Responsiva**: Diseño adaptable a diferentes dispositivos
+## 📸 Demo / Capturas
 
-## Tecnologías Utilizadas
+| | |
+|---|---|
+| ![Login](docs/screenshots/01-login.jpg) | ![Formulario](docs/screenshots/02-formulario.jpg) |
+| Login | Formulario de alta de empleado |
+
+![Listado de empleados](docs/screenshots/03-listado.jpg)
+
+## 🛠️ Tecnologías Utilizadas
 
 ### Backend
 - **Spring Boot 3.2.0**
@@ -26,6 +30,15 @@ Sistema web completo con autenticación de usuarios y operaciones CRUD sobre emp
 - **CSS3** (con diseño responsivo)
 - **JavaScript (Vanilla)**
 - **Axios** (Cliente HTTP)
+
+## Características
+
+- **Autenticación de Usuarios**: Sistema de login con validación de credenciales
+- **CRUD Completo de Empleados**: Crear, Leer, Actualizar y Eliminar empleados
+- **Gestión de Departamentos**: Asignación de empleados a departamentos
+- **Búsqueda**: Búsqueda de empleados por nombre o apellido
+- **Validaciones**: Validación de datos tanto en backend como frontend
+- **Interfaz Responsiva**: Diseño adaptable a diferentes dispositivos
 
 ## Arquitectura del Proyecto
 
@@ -112,8 +125,8 @@ frontend/
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone [URL_DEL_REPOSITORIO]
-cd lab5_capas
+git clone https://github.com/alvaro-oliveros/gestion-empleados-spring-boot.git
+cd gestion-empleados-spring-boot
 ```
 
 ### 2. Configurar la Base de Datos
@@ -306,3 +319,13 @@ curl -X POST http://localhost:8080/api/auth/login \
 2. Ingresar credenciales: jorge / 1234
 3. Verificar redirección a `empleados.html`
 4. Probar las operaciones CRUD
+
+## 🚧 Estado y próximos pasos
+
+- Proyecto académico (Laboratorio 05) con fines de aprendizaje de arquitectura en capas.
+- Las credenciales de prueba (jorge/1234, max/1234) y contraseñas en texto plano en la tabla `usuarios` son solo para el entorno de desarrollo del laboratorio, no para producción.
+- Pendiente: hashing de contraseñas y un mecanismo de autenticación más robusto (JWT) si se quisiera llevar a producción.
+
+## 📄 Licencia
+
+Proyecto académico sin licencia formal. Se sugiere licencia **MIT** si se desea reutilizar el código libremente.
